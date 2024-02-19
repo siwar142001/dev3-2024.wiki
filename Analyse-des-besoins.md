@@ -72,15 +72,17 @@ sur ce dernier dans le but de savoir s’il nous correspond
 * De pouvoir faire des tris sur les annonces selon certains critères spécifiques tels que la localisation, la disponilité, le prix...
 
 ## 2.3. Solution imaginée avec le client 
-
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+[Maquettes du projet](https://www.canva.com/design/DAFdR9StKmI/8uSUTXhuIHZ_0IvnJ6iNig/view?utm_content=DAFdR9StKmI&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview)
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
-
+En développant ce projet, cela apporte au client la vulgarisation des ses services.
+Ce projet au travers de son implémentation permettra de créer du profit non seulement au client mais aussi aux différents utilisateurs de la plateforme.
+Cela permettra aussi de mettre à disposition des espaces que dispose les utilisateurs. 
 ## 2.5. Contraintes 
-
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+La cliente n’a aucune préférence en ce qui concerne le langage de
+programmation à utiliser. Par contre,le code source doit être particulièrement
+conçu avec soin et avec une documentation adéquate, une structure simple et
+lisible car le client aimerait se charger de la maintenance du siteune fois déployé. De plus, le client s'engage à prendre en charge toute dépenses financières liées au projet et aimerait que le site soit en français ainsi que la documentation du code.
 
 ## 2.6. Alternatives existantes
  
