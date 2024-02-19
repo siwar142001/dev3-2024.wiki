@@ -9,13 +9,12 @@
 
 # 1. Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Administrateur : un super-user,il a la possibilité d'éffectuer des tâches qu'un client peut effectuer et plus encore c'est-à-dire la gestion et la mise à jour du site. Il a un droit de modification global exepté sur les informations relatives aux clients
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Client : un utilisateur du site ayant un compte utilisateur ayant déjà ou souhaitantt bénéficier des services offert par le site
+
+* Visiteur:Personne non connecté et ou non inscrite se trouvant sur le site
 
 # 2. EPICs
 
