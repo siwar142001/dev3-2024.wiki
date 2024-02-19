@@ -86,13 +86,15 @@ lisible car le client aimerait se charger de la maintenance du siteune fois dép
 
 ## 2.6. Alternatives existantes
  
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
-
+Comme alternatives existantes, nous avons l'application **AirBNB** qui permet de mettre en ocation des espaces d'habitats et à la différece de AirBNB, le présent projet permet la location de plusieurs types d'espaces spécifiques.
 ## 2.7. Objectifs long terme de ce projet 
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
-
+Mme Fayza n’a pas de préférence en ce qui concerne charte graphique spécifique pour son activité et
+n’a pas d’exigence particulière par rapport au design pour la solution
+envisagée. Elle souhaite tout de même qu’une attention particulière soit
+accordée à l’ergonomie : elle veut une interface utilisateur simple et efficace.
+Les zones de texte dans les formulaires doivent avoir des limites d'insersion afin de prévenir les abus de utilisateurs
