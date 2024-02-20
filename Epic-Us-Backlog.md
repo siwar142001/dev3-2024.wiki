@@ -17,7 +17,17 @@
 * Visiteur:Personne non connecté et ou non inscrite se trouvant sur le site
 
 # 2. EPICs
+Epi: Gestion de reservasion (Aurelle)
 
+Description: L'epic consiste en la réalisation une page de réservasion sur le site. Cette fonctionnalité permettra à l'utilisateur une fois avoir vu l'espace qui correspond à ses attentes de le reservé pour la période qu'il désire. De plus, cette fonctionnalité permettra d'informer le proprietaire que son bien sera mis en location et pour quelle période.
+
+User story associée:
+
+En tant que client, j'aimerai avoir la possibilité de mettre un espace en location sur le site
+
+ En tant que client, j'aimerai avoir la possibilité de louer un espace afin de satisfaire le besoin pour lequel j'aimerais l'avoir
+
+En tant qu'administrateur, j'aimerai pouvoir valider/annuler/ refuser la réservation d'un espace par un client afin qu'il soit sûre de sa réservation
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
 # 3. User Stories
