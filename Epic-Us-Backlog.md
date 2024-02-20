@@ -23,16 +23,16 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 # 3. User Stories
 
 
-1. En tant que visiteur, j'aimerai voir les espaces présents sur le site et leurs différentes caractéristiques afin de savoir si je suis intéressé par les services qu'offre ce site.
-2. En tant que client, j'aimerai avoir la possibilité de mettre un espace en location sur le site
-3. En tant que visiteur, j'aimerai pouvoir créer un compte utilisateur afin de bénéficier des services offert par le site 
-4. En tant que client non connecté, j'aimerai pouvoir me connecté sur le site afin de pouvoir mener plus d'action.
-5. En tant que client, j'aimerai avoir la possibilité de louer un espace afin de satisfaire le besoin pour lequel j'aimerais l'avoir
-6. En tant que visiteur, j'aimerai pouvoir faire un tri sur le site afin de voir que les espaces selon mes criteres.
-7. En tant que client, j'aimerai recevoir un mail de confirmation lorsque je loue un espace
-8. En tant qu'administrateur, j'aimerai voir les clients de mon site afin de bien gérer mon site
-9. En tant qu'administrateur, j'aimerai voir la liste des espaces loués et les clients qui les ont loué 
-10. En tant qu'administrateur, j'aimerai pouvoir valider/annuler/ refuser la réservation d'un espace par un client afin qu'il soit sûre de sa réservation
-11. En tant que visiteur/client, j'aimeraai pouvoir contacter le propriétaire afin d'avoir plus d'informations sur un espace. 
-12. En tant que client, j'aimerai voir les disponibilités d'un espace afin de savoir si ces dernieres correspondent ou pas à ma période voulu
+**US-1**. En tant que visiteur, j'aimerai voir les espaces présents sur le site et leurs différentes caractéristiques afin de savoir si je suis intéressé par les services qu'offre ce site.
+**US-2**. En tant que client, j'aimerai avoir la possibilité de mettre un espace en location sur le site<br>
+**US-3**. En tant que visiteur, j'aimerai pouvoir créer un compte utilisateur afin de bénéficier des services offert par le site <br>
+**US-4**. En tant que client non connecté, j'aimerai pouvoir me connecté sur le site afin de pouvoir mener plus d'action.<br>
+**US-5**. En tant que client, j'aimerai avoir la possibilité de louer un espace afin de satisfaire le besoin pour lequel j'aimerais l'avoir<br>
+**US-6**. En tant que visiteur, j'aimerai pouvoir faire un tri sur le site afin de voir que les espaces selon mes criteres.<br>
+**US-7**. En tant que client, j'aimerai recevoir un mail de confirmation lorsque je loue un espace<br>
+**US-8**. En tant qu'administrateur, j'aimerai voir les clients de mon site afin de bien gérer mon site<br>
+**US-9**. En tant qu'administrateur, j'aimerai voir la liste des espaces loués et les clients qui les ont loué <br>
+**US-10**. En tant qu'administrateur, j'aimerai pouvoir valider/annuler/ refuser la réservation d'un espace par un client afin qu'il soit sûre de sa réservation<br>
+**US-11**. En tant que visiteur/client, j'aimeraai pouvoir contacter le propriétaire afin d'avoir plus d'informations sur un espace. <br>
+**US-12**. En tant que client, j'aimerai voir les disponibilités d'un espace afin de savoir si ces dernieres correspondent ou pas à ma période voulu<br>
 
