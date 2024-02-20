@@ -17,6 +17,19 @@
 * Visiteur:Personne non connecté et ou non inscrite se trouvant sur le site
 
 # 2. EPICs
+**Epics : Authentification (Thierry)**
+
+**Description:** 
+l'Epic consiste à la réalisation de la page d'inscription et de connexion sur le site. Cette fonctionnalité permettra à l'utilisateur de créer un profil et de se connecter avec des informations existante. Cette fonctionnalité t'ouvrira une page sur ton profil personnel.
+
+**User story associée:**
+
+* En tant que nouveau client, avoir la possibilité de se créer un compte sur le site.
+
+* En tant que client, avoir la possibilité de se connecté à son compte sur une page spécifique sur le site.
+
+* En tant que client, avoir la possibilité de voir et modifier des informations sur ton profil.
+
 Epi: Gestion de reservasion (Aurelle)
 
 Description: L'epic consiste en la réalisation une page de réservasion sur le site. Cette fonctionnalité permettra à l'utilisateur une fois avoir vu l'espace qui correspond à ses attentes de le reservé pour la période qu'il désire. De plus, cette fonctionnalité permettra d'informer le proprietaire que son bien sera mis en location et pour quelle période.
