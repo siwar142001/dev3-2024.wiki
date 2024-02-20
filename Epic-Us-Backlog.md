@@ -22,18 +22,17 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 
 # 3. User Stories
 
-_Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
-_Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
 
-Pour rappel, une US analysée comporte :
-- un **nom correct** (Le titre est sous forme "en tant que …, je souhaite… afin de…")
-- un **code unique**, il faut pouvoir les **TRIER PAR ORDRE DE PRIORITE** toutes les US du projet, chacune avec un code, numéro ou nom unique, permettant d'ordonner.
-- la **valeur** pour le client
-- une **description textuelle** claire et complète, accompagnée de maquettes, définissant précisément la US, notamment son début et sa fin.
-- les US sont **bien découpées**. Une US devrait porter sur un ajout fonctionnel utile au client. Idéalement une US devrait pouvoir être implémentée en une journée.
-- la **référence** aux autres US liées, à faire avant ou après, est indiquée pour bien comprendre le contexte
-- les **critères d'acceptation** clairs et complets, sous forme de scénario (voire de checklist), permettant de définir précisément si une US est bien implémentée, complètement (attention aux cas d'erreurs également)
+1. En tant que visiteur, j'aimerai voir les espaces présents sur le site et leurs différentes caractéristiques afin de savoir si je suis intéressé par les services qu'offre ce site.
+2. En tant que client, j'aimerai avoir la possibilité de mettre un espace en location sur le site
+3. En tant que visiteur, j'aimerai pouvoir créer un compte utilisateur afin de bénéficier des services offert par le site 
+4. En tant que client non connecté, j'aimerai pouvoir me connecté sur le site afin de pouvoir mener plus d'action.
+5. En tant que client, j'aimerai avoir la possibilité de louer un espace afin de satisfaire le besoin pour lequel j'aimerais l'avoir
+6. En tant que visiteur, j'aimerai pouvoir faire un tri sur le site afin de voir que les espaces selon mes criteres.
+7. En tant que client, j'aimerai recevoir un mail de confirmation lorsque je loue un espace
+8. En tant qu'administrateur, j'aimerai voir les clients de mon site afin de bien gérer mon site
+9. En tant qu'administrateur, j'aimerai voir la liste des espaces loués et les clients qui les ont loué 
+10. En tant qu'administrateur, j'aimerai pouvoir valider/annuler/ refuser la réservation d'un espace par un client afin qu'il soit sûre de sa réservation
+11. En tant que visiteur/client, j'aimeraai pouvoir contacter le propriétaire afin d'avoir plus d'informations sur un espace. 
+12. En tant que client, j'aimerai voir les disponibilités d'un espace afin de savoir si ces dernieres correspondent ou pas à ma période voulu
 
-Fournir également avant d'implémenter : 
-- une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
-- la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
