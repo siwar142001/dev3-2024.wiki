@@ -23,7 +23,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 # 3. User Stories
 
 
-**US-1**. En tant que visiteur, j'aimerai voir les espaces présents sur le site et leurs différentes caractéristiques afin de savoir si je suis intéressé par les services qu'offre ce site.
+**US-1**. En tant que visiteur, j'aimerai voir les espaces présents sur le site et leurs différentes caractéristiques afin de savoir si je suis intéressé par les services qu'offre ce site.<br>
 **US-2**. En tant que client, j'aimerai avoir la possibilité de mettre un espace en location sur le site<br>
 **US-3**. En tant que visiteur, j'aimerai pouvoir créer un compte utilisateur afin de bénéficier des services offert par le site <br>
 **US-4**. En tant que client non connecté, j'aimerai pouvoir me connecté sur le site afin de pouvoir mener plus d'action.<br>
