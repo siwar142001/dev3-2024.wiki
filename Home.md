@@ -12,7 +12,7 @@ Salmi | siwar142001 | [Lien US] | [Lien US]
 
 ## Description du projet
 
-Le projet présent consiste en la réalisation d'un site de location d'espace. Ce site est utilisable par toutes personnes désirant mettre en location des espaces tels que des térrasses, des cuisines et des piscines et aussi par des personnes désirant louées ces dits espaces.
+Le présent projet consiste en la réalisation d'un site de location d'espaces. Ce site est utilisable par toutes les personnes désirant mettre en location des espaces tels que des terrasses, des cuisines et des piscines, ainsi que par celles désirant louer ces espaces.
 ## Technologies choisies
 
 * Backend : Nodejs
