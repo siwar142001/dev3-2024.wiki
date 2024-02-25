@@ -30,7 +30,7 @@ l'Epic consiste à la réalisation de la page d'inscription et de connexion sur 
 
 * En tant que client, avoir la possibilité de voir et modifier des informations sur ton profil.
 
-Epi: Gestion de reservasion (Aurelle)
+Epic: Gestion de reservasion (Aurelle)
 
 Description: L'epic consiste en la réalisation une page de réservasion sur le site. Cette fonctionnalité permettra à l'utilisateur une fois avoir vu l'espace qui correspond à ses attentes de le reservé pour la période qu'il désire. De plus, cette fonctionnalité permettra d'informer le proprietaire que son bien sera mis en location et pour quelle période.
 
