@@ -17,21 +17,14 @@
 
  
 ## 1.1 Présentation du client
-Madame Fayza Boutuil, fondatrice et ceo de la startup BFOX, consultante dans le
-secteur financier et coach scolaire.
-Elle se distingue de part ses idées innovatrices dans le monde du développement
-applicatif. 
+Madame Fayza Boutuil, fondatrice et PDG de la startup BFOX, est consultante dans le secteur financier et coach scolaire. Elle se distingue par ses idées innovantes dans le domaine du développement d'applications.
 
 ## 1.2 Contacts avec le client
 Le contact avec le client s'est fait via des échanges mails.
 
 ### 1.2.1 Organisation des interactions avec le client
-Les interactions avec le client se feront de façon incrémentale. Une fois les objectifs du client fixés, nous lui proposeront un cahier des charges à valider et definirons ensemble le mvp du projet.
-Les prochaines rencontres se feront toutes les 2 semaines afin de faire un état d'avancement et un sprint review.
-### 1.2.2 Compte-rendu de tous les contacts avec le client
+Les interactions avec le client se dérouleront de manière progressive. Une fois les objectifs du client définis, nous lui présenterons un cahier des charges à valider et travaillerons ensemble sur la définition du MVP du projet. Les réunions suivantes auront lieu toutes les deux semaines pour faire le point sur l'avancement et effectuer une revue de sprint.
  
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
-
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
@@ -43,13 +36,8 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 # 2. Description du Projet
 
 ## 2.1 Contexte
-Madame Fayza trouve que beaucoup de personnes aimeraient faire un certain
-nombre d'activités et n’ont malheureusement pas à leur disposition des locaux ou des espaces pour
-lesdites activités. Elle aimerait pour ce faire mettre en relation les personnes dans le
-besoin et celles disposant des espaces.
-Pour cela, elle voudrait une plateforme en ligne accessible à tout le monde où il
-serait possible de pouvoir louer momentanément ou périodiquement un espace , de
-savoir quand ce dernier est disponible, son coût durant la période choisie.
+Madame Fayza constate que de nombreuses personnes aimeraient participer à diverses activités mais ne disposent malheureusement pas d'espaces adéquats pour les réaliser. Dans le but de remédier à cette situation, elle souhaite mettre en relation les personnes à la recherche d'espaces avec celles qui en possèdent.
+Pour ce faire, elle envisage la création d'une plateforme en ligne accessible à toutes personnes désirant mettre en location un bien et celles qui aimeraient louer un bien , permettant de louer temporairement ou périodiquement des espaces. Les utilisateurs pourront ainsi consulter la disponibilité des espaces, connaître leur coût pour la période choisie, et effectuer des réservations en ligne.
 
 ## 2.2. Description du besoin 
 
@@ -62,10 +50,10 @@ période bien définie
 * Pouvoir voir les différents espaces proposés pour différents domaines
 * Pouvoir avoir un descriptif d’un espace afin d’avoir plus d’informations
 sur ce dernier dans le but de savoir s’il nous correspond
-* Voir les disponibilité d’un espace
+* Voir les disponibilités d’un espace
 * Voir les avis des précédentes personnes sur un espace
 * Voir le prix de cet espace
-* D'avoir un localisation (ville) de l’espace
+* D'avoir une localisation (ville) de l’espace
 * Voir le domaine dans lequel est utilisé cet espace
 * Voir le nombre de personne qu’il peut contenir (superficie)
 * Voir quelques photos de l’espace
@@ -75,18 +63,17 @@ sur ce dernier dans le but de savoir s’il nous correspond
 [Maquettes du projet](https://www.canva.com/design/DAFdR9StKmI/8uSUTXhuIHZ_0IvnJ6iNig/view?utm_content=DAFdR9StKmI&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview)
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-En développant ce projet, cela apporte au client la vulgarisation des ses services.
-Ce projet au travers de son implémentation permettra de créer du profit non seulement au client mais aussi aux différents utilisateurs de la plateforme.
-Cela permettra aussi de mettre à disposition des espaces que dispose les utilisateurs. 
+En développant ce projet, le client bénéficiera d'une meilleure visibilité de ses services grâce à leur promotion sur la plateforme. L'implémentation de ce projet permettra de générer des revenus non seulement pour le client, mais également pour les différents utilisateurs de la plateforme à savoir les proprietaires qui pourront avoir des revenus.
+De plus, cela offrira aux utilisateurs la possibilité de mettre à disposition les espaces dont ils disposent, contribuant ainsi à l'optimisation de leur utilisation. 
 ## 2.5. Contraintes 
 La cliente n’a aucune préférence en ce qui concerne le langage de
-programmation à utiliser. Par contre,le code source doit être particulièrement
+programmation à utiliser. Par contre, le code source doit être particulièrement
 conçu avec soin et avec une documentation adéquate, une structure simple et
-lisible car le client aimerait se charger de la maintenance du siteune fois déployé. De plus, le client s'engage à prendre en charge toute dépenses financières liées au projet et aimerait que le site soit en français ainsi que la documentation du code.
+lisible car le client aimerait se charger de la maintenance du site une fois déployé. De plus, le client s'engage à prendre en charge toute dépenses financières liées au projet et aimerait que le site soit en français ainsi que la documentation du code.
 
 ## 2.6. Alternatives existantes
  
-Comme alternatives existantes, nous avons l'application **AirBNB** qui permet de mettre en ocation des espaces d'habitats et à la différece de AirBNB, le présent projet permet la location de plusieurs types d'espaces spécifiques.
+Comme alternatives existantes, nous avons l'application **AirBNB** qui permet de mettre en location des espaces d'habitats et à la différece de AirBNB, le présent projet permet la location de plusieurs types d'espaces spécifiques.
 ## 2.7. Objectifs long terme de ce projet 
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
