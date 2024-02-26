@@ -44,27 +44,67 @@ Node.js est meilleur pour le développement d'app en temps réel ultra-rapides a
 
 
 # 2. Backend : base de données
-## 2.1 Justification du choix 
+## 2.1 MongoDB :
 ### Avantages de MongoDB :
 
-### Base de Données NoSQL :
- MongoDB offre une flexibilité accrue avec un modèle orienté document, adapté aux applications où le schéma de données peut évoluer fréquemment.
+### Base de Données NoSQL et Flexibilité du Modèle de Données :
+**Besoin du Projet :** Votre projet implique la gestion d'annonces pour la location d'espaces variés, avec des informations pouvant varier d'une annonce à l'autre.
 
-### Modèle de Données Flexible :
- MongoDB, en tant que base de données NoSQL orientée document, offre une flexibilité adaptée à des annonces où le schéma de données peut varier d'une annonce à l'autre.
+**Lien :** MongoDB, en tant que base de données NoSQL, offre une flexibilité exceptionnelle avec un modèle orienté document. Cela permet une gestion aisée des différentes structures de données associées à chaque annonce sans imposer de schéma rigide, répondant ainsi parfaitement à la variabilité attendue dans les informations relatives aux espaces à louer.
 
 ### Performances en Lecture/Écriture Rapides : 
-Les performances de MongoDB sont généralement bonnes, ce qui est crucial pour un site où les utilisateurs publient fréquemment des annonces et effectuent des réservations.
+
+**Besoin du Projet : ** La plateforme impliquera une activité fréquente de publication d'annonces et de réservations d'espaces.
+
+**Lien :** MongoDB est reconnu pour ses performances élevées en lecture/écriture, ce qui est essentiel pour assurer une expérience utilisateur fluide sur le site. Les utilisateurs pourront publier rapidement leurs annonces, et les réservations seront traitées efficacement, garantissant une réactivité optimale de la plateforme.
 
 ### Évolutivité Horizontale : 
-MongoDB est conçu pour être facilement scalable horizontalement, adapté à la gestion de grandes quantités de données.
-Comparaison avec d'autres bases de données :
+
+**Besoin du Projet :** Avec la croissance attendue de la plateforme et la gestion d'un grand nombre d'annonces et d'utilisateurs, l'évolutivité est cruciale.
+
+**Lien :** MongoDB est conçu pour être facilement scalable horizontalement, permettant ainsi de gérer sans problème l'augmentation de la charge de données. Cette capacité d'évolutivité assure une gestion fluide même avec l'expansion du nombre d'annonces et d'utilisateurs sur la plateforme.
+
+### Comparaison avec d'autres bases de données :
+
+![image](https://github.com/siwar142001/dev3-2024/assets/72788299/0b30746e-ef1c-407a-a652-ff6531517fb8)
+
+https://db-engines.com/en/ranking_trend
+
 
 ### MongoDB vs MySQL/PostgreSQL (SQL) : 
+
 MongoDB est plus flexible en termes de schéma, tandis que les bases de données SQL peuvent offrir des fonctionnalités de transaction plus strictes.
 
+**Le type de réplication autorisée : ** MySQL permet la réplication « Maître-Esclave » et « Maître-Maître ». En effet, il permet une réplication multi-source. MongoDB prend en charge la réplication et le partitionnement intégrés. De plus, MongoDB permet un processus appelé « élection automatique ». Cela  permet de configurer une base de données secondaire, qui prend automatiquement le relais en cas de panne de la base de données principale.
+
+**Langage de requête :** PostgreSQL utilise SQL pour les requêtes, tandis que MongoDB utilise JavaScript.
+**Conformité « ACID » :** MySQL est conforme à l'ACID, mais MongoDB ne l'est pas. 
+**Normalisation :** Les concepts fondamentaux des SGBDR exigent que les concepteurs de bases de données éliminent la duplication des données. Les concepteurs de bases de données doivent « normaliser » les données. MongoDB est une base de données NoSQL, elle n'impose donc pas de telles restrictions.
+
+https://devathon.com/blog/sql-vs-nosql-mysql-vs-postgresql-vs-mongodb-vs-cassandra/
+
 ### MongoDB vs Firebase (NoSQL) : 
-Firebase est également NoSQL, mais intégré à une plateforme cloud, offrant des fonctionnalités de temps réel et d'authentification prêtes à l'emploi.
+
+Avant de parler des différences entre Firebase et MongoDB, commençons par les similitudes entre les deux systèmes. Les deux solutions sont des bases de données post-relationnelles avec des modèles et des schémas de données orientés documents similaires à JSON. Elles sont toutes deux conçues pour faciliter le développement d'applications et l'évolutivité horizontale. Firebase et MongoDB permettent aux développeurs de démarrer rapidement et d'itérer sur leurs structures de données au fur et à mesure de leur création. Les deux solutions séparent les données en « collections » pour une répartition facile sur des clusters de bases de données évolutifs.
+
+**Firebase** comprend deux bases de données : Real-Time Database et Cloud Firestore, chacunes optimisées pour le développement d'applications différentes.
+
+Real-Time Database est en réalité davantage un système de publish-subscribe (pubsub) conçu pour une absorption et un traitement rapides des données, tandis que Cloud Firestore est conçu pour le stockage et la récupération de données à long terme. Cloud Firestore fournit une interface de programmation pour récupérer des données basées sur des « références », avec une syntaxe de requête de type SQL conçue pour le traitement asynchrone.
+
+**MongoDB** est une base de données orientée documents plus robuste connue pour ses hautes performances et sa meilleure sécurité, et présente plusieurs avantages par rapport à Firebase. Par exemple, MongoDB peut être exploité avec un logiciel classique ou en mode SaaS (à l'aide de MongoDB Atlas ou MongoDB Cloud), tandis que Firebase est purement un service de base de données cloud.
+
+Le Langage de Requête MongoDB (ou LRM) est conçu dès le départ pour effectuer des requêtes avancées et des mises à jour sur les structures de documents de type JSON au cœur de ces deux bases de données. LRM utilise la même syntaxe JSON que les documents et API MongoDB, et permet d'assembler facilement des requêtes extrêmement puissantes et complexes manuellement ou à l’aide d’un programme.
+Comparaison des performances de Firebase et de MongoDB
+Firebase et MongoDB sont tous deux conçus pour fonctionner correctement à grande échelle, mais étant donné la configurabilité de MongoDB et le niveau de rendement d'Atlas, il est logique de dire que MongoDB arrive en tête en termes de performances pures. De nombreux sites tiers concluent régulièrement que MongoDB surpasse Firebase, bien que cela dépende bien sûr de vos problématiques d’espace et de votre mode d’utilisation.
+
+Il est assez logique de voir MongoDB plus performant : il est conçu pour gérer le même type de traitement de transactions en ligne que les entrepôts relationnels de données, avec des applications en temps réel et des pipelines de données à évolution rapide.
+
+### Quand utiliser Firebase vs MongoDB ?
+
+En règle générale, pour créez un petit projet ou une application mobile dédiée et qu’être lié à un fournisseur cloud n’est pas un problème, Firebase est alors un excellent point de départ. Si on recherche une solution de données plus générale, des performances à grande échelle et des requêtes avancées, MongoDB saura répondre au mieux à ses besoins.
+
+
+https://www.mongodb.com/fr-fr/firebase-vs-mongodb
 
 
 # 3. Frontend
