@@ -73,7 +73,7 @@ lisible car le client aimerait se charger de la maintenance du site une fois dé
 
 ## 2.6. Alternatives existantes
  
-Comme alternatives existantes, nous avons l'application **AirBNB** qui permet de mettre en location des espaces d'habitats et à la différece de AirBNB, le présent projet permet la location de plusieurs types d'espaces spécifiques.
+Comme alternatives existantes, nous avons les applications web Airbnb et Abritel qui permet de mettre en location des espaces d'habitats. Il y a également Peerspace, Splacer ou WeddingWire qui offre la possibilité de louer un lieux pour des évènement comme par exemple, la location d'une grande maison avec jardin pour un mariage. Enfin, à la différence de ses alternatives, notre projet permettrais la location de plusieurs types d'espaces spécifiques.
 ## 2.7. Objectifs long terme de ce projet 
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
