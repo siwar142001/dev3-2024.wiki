@@ -8,3 +8,14 @@ https://hostadvice.com/blog/web-hosting/node-js/node-js-vs-flask/#:~:text=Node.j
 
 Si document publié : 
 * Auteur, titre, date de publication, éditeur, collection, #page
+
+### NodeJS vs Python: 
+
+https://www.bmc.com/blogs/python-vs-nodejs/
+
+https://medium.com/@mehta-deep/node-js-vs-python-how-to-choose-the-best-backend-technology-for-your-project-6e8296989ac0
+
+
+### Angular vs React vs Vue : 
+
+https://blog.dyma.fr/quel-framework-choisir-angular-vue-js-ou-react/?campaignId=18785604935&device=c&utm_source=google&gad_source=1&gclid=CjwKCAiAuNGuBhAkEiwAGId4ah3OS95F7NKq3nx53DSsfmf99tdBzIMGGZCA2xQWAgePIerem_dDARoClpAQAvD_BwE 
