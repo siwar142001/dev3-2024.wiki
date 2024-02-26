@@ -48,13 +48,14 @@ Node.js est meilleur pour le développement d'app en temps réel ultra-rapides a
 ### Avantages de MongoDB :
 
 ### Base de Données NoSQL et Flexibilité du Modèle de Données :
+
 **Besoin du Projet :** Votre projet implique la gestion d'annonces pour la location d'espaces variés, avec des informations pouvant varier d'une annonce à l'autre.
 
 **Lien :** MongoDB, en tant que base de données NoSQL, offre une flexibilité exceptionnelle avec un modèle orienté document. Cela permet une gestion aisée des différentes structures de données associées à chaque annonce sans imposer de schéma rigide, répondant ainsi parfaitement à la variabilité attendue dans les informations relatives aux espaces à louer.
 
 ### Performances en Lecture/Écriture Rapides : 
 
-**Besoin du Projet : ** La plateforme impliquera une activité fréquente de publication d'annonces et de réservations d'espaces.
+**Besoin du Projet :** La plateforme impliquera une activité fréquente de publication d'annonces et de réservations d'espaces.
 
 **Lien :** MongoDB est reconnu pour ses performances élevées en lecture/écriture, ce qui est essentiel pour assurer une expérience utilisateur fluide sur le site. Les utilisateurs pourront publier rapidement leurs annonces, et les réservations seront traitées efficacement, garantissant une réactivité optimale de la plateforme.
 
