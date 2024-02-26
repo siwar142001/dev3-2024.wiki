@@ -63,7 +63,7 @@ sur ce dernier dans le but de savoir s’il nous correspond
 [Maquettes du projet](https://www.canva.com/design/DAFdR9StKmI/8uSUTXhuIHZ_0IvnJ6iNig/view?utm_content=DAFdR9StKmI&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink&mode=preview)
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-En développant ce projet, le client bénéficiera d'une meilleure visibilité de ses services grâce à leur promotion sur la plateforme. L'implémentation de ce projet permettra de générer des revenus non seulement pour le client, mais également pour les différents utilisateurs de la plateforme à savoir les proprietaires qui pourront avoir des revenus.
+En développant ce projet, le client bénéficiera d'une meilleure visibilité de ses services grâce à leur promotion sur la plateforme. Une plateforme permettant aux propriétaires d'espaces tels que des terrasses, des cuisines ou des piscines de les louer à d'autres personnes à des fins diverses. L'idée que les propriétaires peuvent tirer profit de leurs espaces disponibles en les mettant en location, ce qui peut être une source de revenus supplémentaires.
 De plus, cela offrira aux utilisateurs la possibilité de mettre à disposition les espaces dont ils disposent, contribuant ainsi à l'optimisation de leur utilisation. 
 ## 2.5. Contraintes 
 La cliente n’a aucune préférence en ce qui concerne le langage de
