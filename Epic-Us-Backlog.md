@@ -47,6 +47,7 @@ User story associée:
 * En tant que locataire/visiteur, j'aimerai avoir la possibilité de faire des tris sur les reservasions afin d'afiner mes recherches
 
 # 3. User Stories
+[Liste des user stories](https://github.com/users/aurelle-awountsa/projects/3/views/1)
 
 
 
