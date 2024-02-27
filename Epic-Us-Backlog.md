@@ -35,16 +35,21 @@ Epic: Gestion de reservasion (Aurelle)
 Description:L'épic consiste à développer les pages de gestion des réservations sur le site. Cette fonctionnalité permettra à l'utilisateur, une fois qu'il a trouvé l'espace qui correspond à ses attentes, de le réserver pour la période de son choix. De plus, cette fonctionnalité informera le propriétaire que son bien sera mis en location et pour quelle période.
 
 User story associée:
-* En tant que propriétaire, j'aimerais avoir la possibilité de mettre un espace en location sur le site.
+* En tant que propriétaire, j'aimerais avoir la possibilité de mettre un espace en location sur le site.<br>  ![image](https://github.com/siwar142001/dev3-2024/assets/64193958/6b0aa5dd-d308-420a-9623-318af328e02b)
+
 * En tant que locataire, j'aimerais avoir la possibilité de louer un espace afin de satisfaire le besoin pour lequel j'aimerais l'avoir.
 * En tant que propriétaire, j'aimerais avoir la possibilité de confirmer une réservation afin d'établir le gage de location.
 * En tant que locataire, j'aimerais avoir la possibilité d'annuler une réservation en cas de désistement.
-* En tant que propriétaire, j'aimerais avoir la possibilité de modifier une annonce afin de la mettre à jour.
+* En tant que propriétaire, j'aimerais avoir la possibilité de modifier une annonce afin de la mettre à jour.<br> ![image](https://github.com/siwar142001/dev3-2024/assets/64193958/b204e7ec-26b3-40e3-9d1f-dd63768263ab)
+
 * En tant que locataire, j'aimerais avoir la possibilité de modifier une réservation, notamment la période de location, afin de mettre à jour ma réservation.
-* En tant que locataire, j'aimerais avoir la possibilité de consulter mon historique de réservation afin d'avoir une vue sur mes activités sur le site.
-* En tant que propriétaire, j'aimerais avoir la possibilité de voir mon historique d'annonces afin d'avoir une vue sur mes différents biens sur le site.
-* En tant qu'administrateur, j'aimerais pouvoir valider, annuler ou refuser la réservation d'un espace par un client afin qu'il soit sûr de sa réservation.
+* En tant que locataire, j'aimerais avoir la possibilité de consulter mon historique de réservation afin d'avoir une vue sur mes activités sur le site.<br> ![image](https://github.com/siwar142001/dev3-2024/assets/64193958/7d175739-cbd5-46df-8e8c-50fe75f15f39)
+
+* En tant que propriétaire, j'aimerais avoir la possibilité de voir mon historique d'annonces afin d'avoir une vue sur mes différents biens sur le site. <br>![image](https://github.com/siwar142001/dev3-2024/assets/64193958/b5b49ea3-47a8-42b8-9be1-739745d7da7a)
 * En tant que locataire/visiteur, j'aimerai avoir la possibilité de faire des tris sur les reservasions afin d'afiner mes recherches
+* En tant que visiteur, j'aimerai avoir la possibilité de voir les différentes annonces sur  le site afin de savoir si les services de ce site m'interessent<br> ![image](https://github.com/siwar142001/dev3-2024/assets/64193958/410e62f8-1d4b-4693-9619-63ce897e3a55)
+
+
 
 
 
