@@ -24,11 +24,13 @@ l'Epic consiste à la réalisation de la page d'inscription et de connexion sur 
 
 **User story associée:**
 
-* En tant que nouveau client, avoir la possibilité de se créer un compte sur le site.
+* En tant que nouveau client, avoir la possibilité de se créer un compte sur le site. <br> ![image](https://github.com/siwar142001/dev3-2024/assets/125589600/8d20209c-e4a4-43be-b108-0c6830ea1ab1)
 
-* En tant que client, avoir la possibilité de se connecté à son compte sur une page spécifique sur le site.
+* En tant que client, avoir la possibilité de se connecté à son compte sur une page spécifique sur le site. <br> ![image](https://github.com/siwar142001/dev3-2024/assets/125589600/056c5d71-f228-4f32-a8dd-5583a849d81c)
 
-* En tant que client, avoir la possibilité de voir et modifier des informations sur ton profil.
+
+* En tant que client, avoir la possibilité de voir et modifier des informations sur ton profil. <br> ![image](https://github.com/siwar142001/dev3-2024/assets/125589600/c9b22d02-efd5-4915-8d28-d9415a2a4a8c)
+
 
 Epic: Gestion de reservasion (Aurelle)
 
