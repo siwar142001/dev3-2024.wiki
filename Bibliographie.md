@@ -9,6 +9,17 @@ https://hostadvice.com/blog/web-hosting/node-js/node-js-vs-flask/#:~:text=Node.j
 Si document publié : 
 * Auteur, titre, date de publication, éditeur, collection, #page
 
+pour mongoDB : 
+
+https://insights.stackoverflow.com/survey/2020?ref=blog.dyma.fr#technology-most-loved-dreaded-and-wanted-databases-wanted4
+
+https://db-engines.com/en/ranking_trend
+
+https://devathon.com/blog/sql-vs-nosql-mysql-vs-postgresql-vs-mongodb-vs-cassandra/
+
+https://www.mongodb.com/fr-fr/firebase-vs-mongodb
+
+
 ### NodeJS vs Python: 
 
 https://www.bmc.com/blogs/python-vs-nodejs/
