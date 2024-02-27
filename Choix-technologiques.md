@@ -80,6 +80,10 @@ Node.js se distingue comme le choix optimal pour le backend du projet de locatio
 
 **Lien :** MongoDB est conçu pour être facilement scalable horizontalement, permettant ainsi de gérer sans problème l'augmentation de la charge de données. Cette capacité d'évolutivité assure une gestion fluide même avec l'expansion du nombre d'annonces et d'utilisateurs sur la plateforme.
 
+![image](https://github.com/siwar142001/dev3-2024/assets/72788299/e88b7bd7-c49a-4e30-90b9-b7e9fc60f154)
+
+https://insights.stackoverflow.com/survey/2020?ref=blog.dyma.fr#technology-most-loved-dreaded-and-wanted-databases-wanted4
+
 ### Comparaison avec d'autres bases de données :
 
 ![image](https://github.com/siwar142001/dev3-2024/assets/72788299/0b30746e-ef1c-407a-a652-ff6531517fb8)
@@ -144,9 +148,12 @@ Composants Réutilisables : La modularité de React facilite la création de com
 
 React vs Angular : React offre une courbe d'apprentissage plus douce et une plus grande flexibilité, tandis qu'Angular fournit une structure plus robuste et prédéfinie qui peut être avantageuse pour des projets plus importants avec des équipes plus grandes.
 
-![loved](https://github.com/siwar142001/dev3-2024/assets/72788299/01db227e-004b-4a7d-966d-80e2e686da79)
+![image](https://github.com/siwar142001/dev3-2024/assets/72788299/4f808d6a-9685-423f-a9de-040684e1b507)
 
-Ce schéma est issue de l’étude annuelle de 2021 sur l’année 2020 par StackOverflow -plus grande communauté de développeurs au monde-, elle est miss à jour chaque année. Ici on peut voir que React est très apprécié par les développeurs qui l’utilisent. Vue.js est juste derrière et Angular un petit peu plus loin.
+Ce schéma est issue de l’étude annuelle par StackOverflow -plus grande communauté de développeurs au monde-, elle est miss à jour chaque année. Ici on peut voir que React est très apprécié par les développeurs qui l’utilisent. Vue.js est juste derrière et Angular un petit peu plus loin.
+
+https://insights.stackoverflow.com/survey/2020?ref=blog.dyma.fr#most-loved-dreaded-and-wanted
+
 
 Les limites de ce type de sondages c’est que les courbes d’apprentissage de ces frameworks sont très différentes et que Vue.js et React sont réellement très faciles à prendre en main contrairement à Angular qui nécessite un peu plus d’efforts. On notera également qu’ils regroupent Angular et Angular.js qui n’ont rien à voir ce qui fausse également les résultats.
 
