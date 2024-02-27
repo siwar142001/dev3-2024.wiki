@@ -46,7 +46,82 @@ User story associée:
 * En tant qu'administrateur, j'aimerais pouvoir valider, annuler ou refuser la réservation d'un espace par un client afin qu'il soit sûr de sa réservation.
 * En tant que locataire/visiteur, j'aimerai avoir la possibilité de faire des tris sur les reservasions afin d'afiner mes recherches
 
+
+
+
+### Epic 3: Management Administrateur (Siwar)
+
+**Objectif de l'Epic :**
+
+L'objectif principal de cet Epic est de fournir aux administrateurs de la plateforme les outils nécessaires pour gérer efficacement les utilisateurs, les annonces, et assurer la modération appropriée.
+
+Fonctionnalités Clés :
+
+**1. **Tableau de Bord Administrateur :****
+
+**Description :** Un tableau de bord intuitif offrant une vue consolidée des activités, des statistiques et des notifications pertinentes.
+
+**Fonctionnalités :**
+* Statistiques globales (utilisateurs actifs, annonces en cours, réservations effectuées).
+* Notifications en temps réel sur les activités importantes.
+* Accès facile aux outils de gestion des utilisateurs et des annonces.
+
+**2. Gestion des Utilisateurs :**
+
+**Description :** Un ensemble complet d'outils pour examiner et administrer les comptes des utilisateurs.
+
+**Fonctionnalités :**
+* Recherche avancée et filtrage des utilisateurs.
+* Détails de profil complet avec historique d'activité.
+* Possibilité de suspendre, réactiver ou supprimer des comptes.
+* Vue d'ensemble des rapports et signalements des utilisateurs.
+
+**3. Gestion des Annonces :**
+
+**Description :** Des fonctionnalités pour superviser et maintenir les annonces sur la plateforme.
+
+**Fonctionnalités :**
+* Recherche et filtrage avancés des annonces.
+* Vue détaillée des informations de chaque annonce.
+* Possibilité de suspendre, réactiver ou supprimer des annonces.
+* Outils de modération pour examiner et résoudre les signalements d'annonces inappropriées.
+
+**4. Outils de Modération et de Signalement :**
+
+**Description :** Des fonctionnalités pour garantir une expérience utilisateur sûre et conforme.
+
+**Fonctionnalités :**
+* Interface de signalement pour les utilisateurs.
+* Outils de modération pour enquêter sur les signalements.
+* Possibilité de prendre des mesures telles que la suspension temporaire ou la suppression définitive.
+* Historique des actions de modération pour la transparence.
+
+
 # 3. User Stories
+
+1. Tableau de Bord Administrateur :
+* En tant qu'administrateur, je veux pouvoir accéder à un tableau de bord centralisé pour surveiller l'activité de la plateforme.
+* En tant qu'administrateur, je veux avoir un accès rapide aux outils de gestion des utilisateurs et des annonces depuis le tableau de bord.
+
+2. Gestion des Utilisateurs :
+* En tant qu'administrateur, je veux pouvoir rechercher des utilisateurs en fonction de critères tels que le nom, l'email ou le statut du compte.
+* En tant qu'administrateur, je veux pouvoir suspendre temporairement ou supprimer définitivement des comptes d'utilisateurs.
+
+3. Gestion des Annonces :
+* En tant qu'administrateur, je veux pouvoir rechercher et filtrer les annonces en fonction de critères tels que la localisation, la catégorie ou le statut de l'annonce.
+* En tant qu'administrateur, je veux pouvoir suspendre temporairement ou supprimer définitivement des annonces.
+
+4. Outils de Modération et de Signalement :
+* En tant qu'administrateur, je veux avoir accès à un système de signalement où les utilisateurs peuvent signaler des comportements inappropriés ou des contenus non conformes.
+* En tant qu'administrateur, je veux pouvoir enquêter sur les signalements et prendre des mesures appropriées.
+
+
+
+
+
+
+
+
 [Liste des user stories](https://github.com/users/aurelle-awountsa/projects/3/views/1)
 
 
