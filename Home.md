@@ -25,7 +25,7 @@ Le présent projet consiste en la réalisation d'un site de location d'espaces. 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://trello.com/b/Gh3rTzuP/dev3-2023-2024)
+* [Gestionnaire de tâches](https://github.com/users/aurelle-awountsa/projects/3/views/1)
 * [Gestionnaire de temps](https://app.clockify.me/projects/65d1c48798134561767deaa4/edit#tasks)
 * [Fichier de suivi](https://ephec.sharepoint.com/:x:/r/sites/DevIII-tudiants2024-G12-Places/Documents%20partages/L12%20-%20Places/G12_2T-Web-2024_Suivi-coaching.xlsx?d=wf821691a7367425889a6ed36236bcae8&csf=1&web=1&e=fuNlRW)
 * [Documentation de l'API](https://url_to_fill)
