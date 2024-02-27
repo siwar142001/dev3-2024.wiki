@@ -26,10 +26,10 @@ l'Epic consiste à la réalisation de la page d'inscription et de connexion sur 
 
 * En tant que nouveau client, avoir la possibilité de se créer un compte sur le site. <br> ![image](https://github.com/siwar142001/dev3-2024/assets/125589600/237ad2e2-cee6-4989-a137-a36452dd1dc0)
 
-* En tant que client, avoir la possibilité de se connecté à son compte sur une page spécifique sur le site. <br> ![image](https://github.com/siwar142001/dev3-2024/assets/125589600/15be9ce0-31b7-4425-8b4c-69e0923fd2f5)
+* En tant que locataire/propriétaire, avoir la possibilité de se connecté à son compte sur une page spécifique sur le site. <br> ![image](https://github.com/siwar142001/dev3-2024/assets/125589600/15be9ce0-31b7-4425-8b4c-69e0923fd2f5)
 
 
-* En tant que client, avoir la possibilité de voir et modifier des informations sur ton profil. <br> ![image](https://github.com/siwar142001/dev3-2024/assets/125589600/cd0d4284-7a20-443a-840d-af87cc8aa953)
+* En tant que locataire/propriétaire, avoir la possibilité de voir et modifier des informations sur ton profil. <br> ![image](https://github.com/siwar142001/dev3-2024/assets/125589600/cd0d4284-7a20-443a-840d-af87cc8aa953)
 
 
 Epic: Gestion de reservasion (Aurelle)
