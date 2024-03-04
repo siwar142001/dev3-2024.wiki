@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Awountsa | aurelle-awountsa | [Lien US] | [Lien US] 
-Laloux | ThierryLaloux | [Lien US] | [Lien US] 
+Laloux | ThierryLaloux | [[Lien US]](https://github.com/users/aurelle-awountsa/projects/3/views/1?pane=issue&itemId=54622503) | [Lien US] 
 Salmi | siwar142001 | [Lien US] | [Lien US] 
  
 
