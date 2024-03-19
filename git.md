@@ -5,6 +5,4 @@
 
 ```
 ## 1. Explication et justification du git workflow utilisé
-Nous avons opté pour le Git Workflow où chaque membre possède sa propre branche car il semblait être le plus simple à mettre en œuvre pour notre projet.
-
-Nous avons donc réparti les tâches entre nous afin d'éviter les conflits lorsque plusieurs personnes travaillent sur une même tâche. Une fois qu'une tâche est finalisée, nous soumettons une pull request pour intégrer la fonctionnalité dans la branche principale, permettant ainsi aux autres membres du groupe de récupérer le travail accompli par chacun.
+Nous avons opté pour le workflow Git dans lequel chaque membre possède sa propre branche, car il semblait être le plus simple à mettre en œuvre pour notre projet. Nous avons donc réparti les tâches entre nous afin d'éviter les conflits lorsque plusieurs personnes travaillent sur la même tâche. De plus, afin de ne pas altérer le code correctement fonctionnel, il nous a semblé judicieux que chacun poste sur sa branche sa tâche réalisée. Une fois qu'une tâche est finalisée, nous soumettons une pull request pour intégrer la fonctionnalité dans la branche principale. Cela permet ainsi aux autres membres du groupe de récupérer le travail accompli par chacun et d'avoir une branche principale stable.
