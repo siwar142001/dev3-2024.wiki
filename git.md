@@ -9,6 +9,7 @@ Nous avons opté pour le workflow Git dans lequel chaque membre possède sa prop
 
 ## Fonctionnement
 
-Au lieu d'utiliser une branche master, github flow utilise plusieurs branches. Une master, qui stocke l'historique des versions officielles et les branche de développement qui servent pour l'intégration des fonctionnalitées.
+Au lieu d'utiliser une branche master, github flow utilise plusieurs branches. Une master, qui stocke l'historique des versions officielles et les branche de développement qui servent pour l'intégration des fonctionnalitées.L'idée principale derrière ce modèle est de maintenir le code maître dans un état déployable constant et peut donc prendre en charge les processus d'intégration continue et de livraison continue.
 
 schéma git-flow
+![image](https://github.com/siwar142001/dev3-2024/assets/64193958/64306641-a949-403f-8d99-d110f103424d)
