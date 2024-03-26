@@ -34,5 +34,6 @@ https://blog.dyma.fr/quel-framework-choisir-angular-vue-js-ou-react/?campaignId=
 
 
 
+Example page admin: 
 
 https://youtu.be/pWd29MtFGJA?si=_f2aPvGYnWzK6O-P
