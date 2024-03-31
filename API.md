@@ -29,6 +29,10 @@ L'API contient des points de terminaisons pour les utilisateurs et les espaces. 
 | Créer un nouvel espace               | /spaces/addsapace       | POST    | Crée un nouvel espace avec les données fournies                |
 | Mettre à jour un espace par ID       | /spaces/:id             | PUT     | Met à jour les détails de l'espace avec l'ID spécifié          |
 | Supprimer un espace par ID           | /articles/:id           | DELETE  | Supprime l'espace avec l'ID spécifié                           |
+| Obtenir la liste des notifications   | /notifications          | GET     | Renvoie la liste des notifications pour un utilisateur donné   |                 
+| Marquer une notification comme lue   | /notifications/:id/markRead| PUT  |  Marque une notification spécifique comme lue                  |
+| Supprimer une notification           | /notifications/:id      |  DELETE | Supprime une notification spécifique                           |
+
 
 
 ## 2. Documentation de l'API
