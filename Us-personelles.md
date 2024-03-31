@@ -33,6 +33,8 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 ## US perso détaillée [Thierry](https://github.com/users/aurelle-awountsa/projects/3/views/1?pane=issue&itemId=54622503)
 
+## US perso détaillée [Siwar](https://github.com/users/aurelle-awountsa/projects/3/views/1?pane=issue&itemId=57720959)
+
 
 
 
