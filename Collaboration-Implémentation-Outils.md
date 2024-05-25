@@ -44,19 +44,21 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+L'organisation de notre groupe de travail s'appuie sur plusieurs facteurs principaux, à savoir :
 
+* L'organisation individuelle de chaque étudiant : le fait que nous ayons des emplois du temps différents a contribué à un grand décalage et un manque de stabilité en ce qui concerne les réunions de groupe.
+* Le niveau de développement de la matière : Nous ne commençons pas le projet avec les mêmes bases, et nous rencontrons tous des difficultés, mais à des degrés différents.
+Toutefois, malgré ces multiples difficultés, nous nous rencontrions tous les mercredis afin de faire le point sur notre progression et d'essayer de résoudre, dans la mesure du possible, les difficultés rencontrées par chaque membre du groupe.
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+Les problèmes majeurs du groupe étaient liés aux rencontres et à la communication. L'organisation des réunions n'a pas toujours été respectée car nous n'avions pas les mêmes emplois du temps. Afin de remédier à ces problèmes, avec l'appui du professeur, nous avons pris l'initiative de nous rencontrer les mercredis et, lors des séances de coaching, de nous entraider afin de pouvoir avancer dans le projet. 
 
 # 3. Outils utilisés
 
 
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
-
+Comme gestionnaire de tâches,  nous avons utilisés Github project 
 ## 3.2 Gestionnaire de temps
 
 ## 3.3 Outils de communication et de partage
