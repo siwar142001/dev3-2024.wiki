@@ -58,20 +58,14 @@ Les problèmes majeurs du groupe étaient liés aux rencontres et à la communic
 
 ## 3.1 Gestionnaire de tâches
 
-Comme gestionnaire de tâches,  nous avons utilisés Github project 
+Comme gestionnaire de tâches,  nous avons utilisés Github project [Github project](https://github.com/users/aurelle-awountsa/projects/3/views/1)
 ## 3.2 Gestionnaire de temps
-
+L'outils de gestion de temps utilisé est Clockify
 ## 3.3 Outils de communication et de partage
-
+Comme outils de communication et de partage, nous avons utilisé Discord et Teams
 ## 3.4 Outils de développement
-
-_[IDE, extensions, test, etc...]_
-
+Afin de developper ce projet, nous avons utilisé comme IDE VS code et Webstorm de plus,  afin de tester nos api, nous avons utilisé postman ainsi que pour le developpement de test 
 ## 3.5 Autres outils
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
-
-
 # 4. Qualité du code
-
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+En ce qui concerne la qualité du code, les noms des variavbles et des fichiers sont compréhensibles et explicites. Le code est documenté, lisible et correcetement indenté
