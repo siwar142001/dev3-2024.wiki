@@ -30,10 +30,18 @@ https://hostadvice.com/blog/web-hosting/node-js/node-js-vs-flask/#:~:text=Node.j
 ### Angular vs React vs Vue : 
 
 https://blog.dyma.fr/quel-framework-choisir-angular-vue-js-ou-react/?campaignId=18785604935&device=c&utm_source=google&gad_source=1&gclid=CjwKCAiAuNGuBhAkEiwAGId4ah3OS95F7NKq3nx53DSsfmf99tdBzIMGGZCA2xQWAgePIerem_dDARoClpAQAvD_BwE 
+### Déploiement
+https://blog.back4app.com/fr/quest-ce-que-heroku/#Qu8217est-ce_que_Heroku
 
+https://www.youtube.com/watch?v=zE_MSacawag
 
-
+https://www.youtube.com/watch?v=1ArXW17gvD4
 
 Example page admin: 
 
 https://youtu.be/pWd29MtFGJA?si=_f2aPvGYnWzK6O-P
+
+### Tuto Développement
+https://www.youtube.com/playlist?list=PLflVqQLAWzC9qybF40gPXpzntMQIoYG5u
+
+ChatGpt
