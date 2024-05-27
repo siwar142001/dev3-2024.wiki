@@ -3,12 +3,14 @@ _[La vidéo doit être déposée dans votre canal d'équipe Teams]_
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+* Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ?<br/>Nous sommes satisfaits du chemin parcouru dans la réalisation de ce projet et de son résultat car au vu du point de départ, cela semblait très difficile ; bien que cela ait été le cas, la persévérance et la détermination nous ont permis d'obtenir un résultat pas complet mais satisfaisant.
+
+* Chacune des phases a-t-elle été correctement menée à bien?<br/>Toutes les phases du projet, de l'analyse au déploiement en passant par le développement, la sécurisation et le débogage, se sont bien déroulées.
+* Le client est-il content?  Et vous ? Que faudrait-il ajouter ?<br/> 
 Le projet comportant de nombreuses fonctionnalités, quelques unes ont été implémentés à savoir l'ajout d'un espace, l'affichage des espaces, la création d'un compte utilisateur, toutes les phases du projet ont été implémenté dans l'ordre à savoir la phase d'analyse, d'implémentation, de testing et de déploiement.
 Le projet n'étant pas totalement implémenté, la satisfaction n'est pas total car toutes les attentes n'ont pas encore été respecté. En ajoutant le reste de fonctionnalités du projet, la satisfaction sera à son rendez-vous.
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
-
+* Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?<br/>
 Il y a eu aucun changement d'architecture dans le code.
 # 2. Points forts du projet
 
@@ -53,7 +55,7 @@ En conclusion, ce projet nous a permi d'explorer le developpement web ainsi que 
 | **Total**     |   **xxxh** |**xxxh**    |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
-
+Le temps passé sur ce projet n'a pas été du temps perdu. Chaque étape, de l'analyse au déploiement en passant par le développement, a demandé un investissement considérable en temps. Pendant la phase d'analyse, nous avons consacré beaucoup de temps à conceptualiser le projet par écrit, en l'examinant sous différents angles. La phase de développement a nécessité une période d'apprentissage importante, de prise en main des outils et de résolution d'erreurs. Il ne faut pas sous-estimer non plus le temps consacré à la documentation, ainsi que la phase de tests et de déploiement. L'implication dans le travail n'était pas uniforme au sein du groupe en raison des différents niveaux d'implication, des rythmes d'apprentissage et de la compréhension du sujet. Cependant, la contribution de chaque membre a été effective.
 
 # Bilans individuels
 
