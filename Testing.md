@@ -82,7 +82,9 @@ Le test que j'ai réalisé était lié à ma user story personnelle celle de l'a
 [Test sur postman](https://speeding-desert-924630.postman.co/workspace/New-Team-Workspace~508a2de2-e929-420f-930b-505ceb4fa898/request/15477561-5136cba3-05cb-458d-b4f7-01d8feb6578c?action=share&creator=15477561&ctx=documentation&active-environment=15477561-ca3edde5-5f0c-4f4a-ba1b-116a76a556c5)
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_ (Se reférer au tableau précédent)
 
-## 4.2 Etudiant 2
+## 4.2 Etudiant 2 Thierry Laloux
+
+Le test que j'ai réalisé était lié à ma user story personnelle celle de la page de réservation. J'ai juste testé le fonctionnement de mon API avec Postman
 
 ## 4.3 Etudiant 3
 
