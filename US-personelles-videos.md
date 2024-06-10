@@ -19,3 +19,5 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 [Video us perso Aurelle Awontsa](https://ephec.sharepoint.com/sites/DevIII-tudiants2024-G12-Places/_layouts/15/stream.aspx?id=%2Fsites%2FDevIII%2Dtudiants2024%2DG12%2DPlaces%2FDocuments%20partages%2FL12%20%2D%20Places%2Fvideo%20perso%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E712663a8%2D7ce4%2D49e9%2D96ce%2D379af16d3ee8)
+
+[Vidéo us perso Thierry Laloux](https://ephec.sharepoint.com/:v:/r/sites/thierry/Documents%20partages/General/Recordings/Nouvelle%20r%C3%A9union%20de%20canal-20240610_110548-Enregistrement%20de%20la%20r%C3%A9union.mp4?csf=1&web=1&e=87l7Gb)
