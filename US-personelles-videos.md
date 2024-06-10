@@ -22,6 +22,4 @@ Elle doit contenir dans cet ordre :
 
 [Vidéo us perso Thierry Laloux](https://ephec.sharepoint.com/:v:/r/sites/thierry/Documents%20partages/General/Recordings/Nouvelle%20r%C3%A9union%20de%20canal-20240610_110548-Enregistrement%20de%20la%20r%C3%A9union.mp4?csf=1&web=1&e=87l7Gb)
 
-
-[Vidéo us perso Siwar Salmi]
-https://ephec-my.sharepoint.com/personal/he201969_students_ephec_be/_layouts/15/stream.aspx?id=%2Fpersonal%2Fhe201969%5Fstudents%5Fephec%5Fbe%2FDocuments%2FEnregistrement%2D20240610%5F115521%2Ewebm&nav=%7B%22defaultNavPanel%22%3A%7B%22pluginName%22%3A%22MediaSettingsLayer%22%7D%7D&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ed301ee53%2D99bc%2D4f10%2Da2d6%2Db08f083ef811
+[Vidéo us perso Siwar](https://ephec-my.sharepoint.com/personal/he201969_students_ephec_be/_layouts/15/stream.aspx?id=%2Fpersonal%2Fhe201969%5Fstudents%5Fephec%5Fbe%2FDocuments%2FEnregistrement%2D20240610%5F115521%2Ewebm&nav=%7B%22defaultNavPanel%22%3A%7B%22pluginName%22%3A%22MediaSettingsLayer%22%7D%7D&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ed301ee53%2D99bc%2D4f10%2Da2d6%2Db08f083ef811)
