@@ -23,34 +23,65 @@ ASPECTS LEGAUX
 
 ## 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+Les biens à protéger dans ce projet sont multiples et variés:
+* La base de données: la base de données contient de nombreuses informations telles que les données utilisateurs, les espaces du site, les données de paiement
+* Le code et le serveur contiennent les apis vers différents informations menants à la base de données
+> Données Utilisateur
+* Informations d'identification personnelle: le nom,adresse mail ...
+* Données d'authentification:Mots de passe (doivent être hachés), jetons d'authentification (tokens)
+> Données de l'application
+> Informations sur les espaces
+> Données de transaction
+> Notifications
 
 ## 1.2 Risques
-
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
-
-Classez ces menaces en fonction du risque.]
+1. Menaces liées à l'authentification et à l'autorisation
+* Vol de jetons d'authentification (Tokens): Attaques de type "Token Hijacking" où un attaquant obtient un token valide pour accéder aux ressources.
+* Tentatives de deviner des mots de passe en essayant de nombreuses combinaisons.
+2. Menaces liées aux données sensibles
+* Données sensibles accidentellement rendues accessibles à des utilisateurs non autorisés.
+3. Menaces liées aux API et à l'applications Web
+* Injection SQL: Insertion de requêtes SQL malveillantes dans les entrées de l'application pour accéder ou manipuler les bases de données.
+* Cross-Site Scripting: Injection de scripts malveillants dans les pages web vues par d'autres utilisateurs.
+  
 
 ## 1.3 Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+> Chiffrement
 
+* Chiffrez les données sensibles en transit (utilisez HTTPS) et au repos.
+* Utilisez des algorithmes de hachage sécurisés pour les mots de passe (comme bcrypt).
+
+> Contrôles d'accès
+
+* Implémentez une authentification forte.
+* Limitez l'accès aux données en fonction des rôles d'où la création d'un compte admin.
+
+> Sécurité des API
+
+* Protégez les endpoints d'API avec des tokens d'authentification.
+* Validez toutes les entrées pour éviter les injections SQL.
 ## 1.4 Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+> Logs et Journaux d'Activité :
+
+* Serveur Web et API : Configurez des journaux détaillés pour toutes les requêtes entrantes et sortantes. Cela inclut les journaux d'accès et les journaux d'erreurs.
+* Serveur de Base de Données : Activez les logs pour enregistrer les accès, les erreurs et les requêtes SQL.
+* Application : Utilisez des bibliothèques de logging pour enregistrer les erreurs, les événements critiques, les tentatives de connexion et les modifications des données utilisateur.
+> Monitoring et Alertes :
+
+* Services de Monitoring : Utilisez des services comme Prometheus, Grafana, Datadog, ou New Relic pour surveiller les performances de l'application, l'utilisation des ressources, et détecter les anomalies.
+* Alertes : Configurez des alertes pour les événements anormaux, tels que les taux de requêtes échouées élevés, les pics de trafic inhabituels, les tentatives de connexion multiples échouées, 
 
 ## 1.5 Diagramme de flux de données
 
 
 # 2. Sécurisation
 
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
+* Chiffrez les données sensibles en transit (utilisez HTTPS) et au repos.
+* Utilisez des algorithmes de hachage sécurisés pour les mots de passe (comme bcrypt).
+* Protégez les endpoints d'API avec des tokens d'authentification.
+* Limitez l'accès aux données en fonction des rôles.
 
 # 3. Validation de la sécurité
 
