@@ -100,6 +100,7 @@ Les biens à protéger dans ce projet sont multiples et variés:
 # 5. Bilan et Limites
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+Bien que des mesures de sécurité significatives aient été mises en place, l'application nécessite des améliorations pour atteindre un niveau de sécurité optimal et une conformité légale complète. La mise en œuvre intégrale des mesures de sécurité manquantes et la définition du cadre légal permettront de renforcer la protection des données et de garantir la conformité aux réglementations en vigueur.
 
 
 
